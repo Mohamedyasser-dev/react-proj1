@@ -1,3 +1,4 @@
+
 # Logs
 logs
 *.log
@@ -7,10 +8,30 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+web_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+.next/
+out/
+.nuxt/
+.output/
+.nitro/
+.vuepress/dist/
+.svelte-kit/
+**/.vitepress/dist
+
+# Local files and environment variables
 *.local
+.env
+.env.*
+!.env.example
 
 # Editor directories and files
 .vscode/*
@@ -22,3 +43,57 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+.vscode-test/
+
+# Node.js runtime and diagnostics
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+pids
+*.pid
+*.seed
+*.pid.lock
+.node_repl_history
+
+# Testing and coverage
+coverage/
+*.lcov
+.nyc_output/
+lib-cov/
+
+# Package manager files
+.npm/
+.eslintcache
+.stylelintcache
+*.tgz
+.yarn-integrity
+.pnp.*
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Other tools and caches
+.grunt/
+.lock-wscript
+build/Release/
+.cache/
+.parcel-cache/
+.firebase/
+.tern-port
+.dynamodb/
+.serverless/
+.fusebox/
+**/.vitepress/cache
+.docusaurus/
+.turbo/
+.nx/cache/
+.nx/workspace-data/
+.nx/migrate-runs/
+.astro/
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+.vite/
